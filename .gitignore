@@ -1,0 +1,19 @@
+venev# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build/output
+build/
+*.mp4
+*.jpg
+.tmp_*
+
+# Logs (future)
+logs/
